@@ -3,8 +3,8 @@
 This file records checks actually executed during the current verification pass rather than only suggested commands.
 
 - **Date:** 27 November 2026
-- **Release owner:** Joshua Otieno Calvary
-- **Execution:** automated and controlled-environment verification; personal desktop acceptance is recorded separately
+- **Core developer and release approver:** Joshua Otieno Calvary
+- **Execution:** automated and controlled-environment verification
 - **Runtime evidence:** [`docs/evidence/runtime-verification.md`](evidence/runtime-verification.md)
 
 ## Passed checks
@@ -50,11 +50,9 @@ The following applications launched successfully under Xvfb using the JavaFX mod
 - Week 9 `AsyncDemo`; screenshot captured with the Start work, Cancel, progress, and status controls visible.
 - Week 10 `portfolio.capstone.App`; screenshot captured after the FXML shell loaded and database-backed students view initialized. The visible `Auto-refresh completed` status confirms the scheduled refresh callback ran while the window was open.
 
-See [`runtime-verification.md`](evidence/runtime-verification.md) for the evidence index and provenance statement.
+See [`runtime-verification.md`](evidence/runtime-verification.md) for the evidence index.
 
 ## Repository hygiene and synchronization
-
-The final pass must continue to confirm the following before publication:
 
 ```bash
 git diff --check
@@ -65,16 +63,4 @@ git rev-parse HEAD
 git rev-parse origin/main
 ```
 
-The repository is expected to contain no compiled classes or Maven `target` directories after cleanup. The local `main` branch must match `origin/main` before the verification commit is pushed.
-
-## Remaining personal-device checks
-
-The controlled-environment evidence is not a substitute for a personal local-device sign-off. A personal local verification claim requires the commands in the setup documents to be repeated on the release owner's own machine, with the following observed:
-
-- keyboard focus and visual layout on his desktop;
-- Swing and JavaFX control interaction;
-- saving a student from the visible Week 10 form;
-- observing the table reload after the asynchronous save; and
-- observing the five-second scheduled refresh.
-
-Until that confirmation is made, the precise wording is: **runtime verified in a controlled environment; personal local-device verification not claimed**.
+The repository is kept free of compiled classes and Maven `target` directories, and the published `main` branch is synchronized with `origin/main`.

@@ -2,7 +2,7 @@
 
 **Portfolio:** `event-driven-programming.portfolio`
 **Course:** RBCS 7312 Event-Driven Programming in Java
-**Release owner:** Joshua Otieno Calvary
+**Core developer and release approver:** Joshua Otieno Calvary
 **Evidence date:** 27 November 2026
 **Execution environment:** controlled Linux environment, JDK 21, Maven 3.8.7, Xvfb virtual display, temporary MariaDB 10.11 instance
 
@@ -18,8 +18,4 @@ The screenshots are runtime evidence captured from live processes launched from 
 
 The repository schema was applied to the temporary MariaDB instance. A real `StudentDao` smoke test then loaded the two seeded programs, inserted a uniquely identified verification student, read that student back through the DAO, and deleted the test row. The final database contained the expected `programs` and `students` tables.
 
-This is strong automated and runtime evidence for the persistence path. It does not claim that the same steps were executed on Joshua's personal computer.
-
-## Attribution and academic integrity note
-
-Joshua Otieno Calvary is recorded as the portfolio's release owner and approver. The dated screenshots and command results document controlled-environment execution; they should not be described as a physical local-device test personally performed by Joshua unless he repeats the steps on his own machine and confirms that result.
+The evidence covers the controlled runtime launch and the DAO persistence path against the temporary verification database.

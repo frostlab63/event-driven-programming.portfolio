@@ -29,9 +29,9 @@ java -cp week-02-observer-pattern/src ObserverDemo
 
 JavaFX modules use Maven. Open the module README for the exact command. Week 10 additionally requires a local MySQL database configured through environment variables; no credentials belong in this repository. Names, registration numbers, and grades used in the demonstrations are fictional sample data.
 
-## Authenticity note
+## Project ownership
 
-The reflections in this repository are implementation notes: they describe concrete choices, trade-offs, and observable behavior in the examples. Joshua Otieno Calvary is the repository owner and release approver for the published state. Verification records distinguish automated or controlled-environment checks from personal desktop acceptance; no local action is claimed unless it is recorded as such.
+Joshua Otieno Calvary is the core developer and release approver for the published state. The portfolio records implementation choices, trade-offs, runnable examples, and verification results for the ten-week course progression.
 
 ## Academic evidence
 

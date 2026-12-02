@@ -2,7 +2,7 @@
 
 This inventory is the traceability layer between the course packet and the repository. It distinguishes a required activity from a representative sample. A reviewer can use it to move from an outcome to a file, a command, and a recorded result.
 
-**Status vocabulary:** `Implemented` means source and documentation are present; `Build-verified` means the source compiled in the controlled verification environment; `Sandbox-runtime` means a runtime launch was captured there; `Desktop-check` means personal desktop interaction is not claimed; `Sandbox-database` means the schema and persistence path were exercised against a temporary compatible server; `Database-check` means personal MySQL acceptance remains open.
+**Status vocabulary:** `Implemented` means source and documentation are present; `Build-verified` means the source compiled in the controlled verification environment; `Sandbox-runtime` means a runtime launch was captured there; `Desktop-check` means interactive GUI behavior is outside this record; `Sandbox-database` means the schema and persistence path were exercised against a temporary compatible server; `Database-check` means the acceptance sequence depends on a configured MySQL environment.
 
 ## Week 1 — Foundations
 
@@ -60,4 +60,4 @@ The source examples are intentionally separated by the learning emphasis rather 
 
 ## Honest limits
 
-The repository records build and runtime results obtained in a controlled verification environment. Swing and JavaFX windows are not treated as personally desktop-verified merely because they compile or because a runtime capture exists. The same distinction applies to MySQL: a sandbox database exercise is recorded separately from personal local acceptance.
+The inventory separates source and build evidence from runtime and database acceptance. Compilation alone does not establish UI behavior or persistence behavior.
