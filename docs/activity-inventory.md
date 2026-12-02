@@ -2,7 +2,7 @@
 
 This inventory is the traceability layer between the course packet and the repository. It distinguishes a required activity from a representative sample. A reviewer can use it to move from an outcome to a file, a command, and a recorded result.
 
-**Status vocabulary:** `Implemented` means source and documentation are present; `Build-verified` means the source compiled in this environment; `Desktop-check` means the interaction still needs a local GUI session; `Database-check` means it requires MySQL credentials and the supplied schema.
+**Status vocabulary:** `Implemented` means source and documentation are present; `Build-verified` means the source compiled in the controlled verification environment; `Sandbox-runtime` means a runtime launch was captured there; `Desktop-check` means personal desktop interaction is not claimed; `Sandbox-database` means the schema and persistence path were exercised against a temporary compatible server; `Database-check` means personal MySQL acceptance remains open.
 
 ## Week 1 — Foundations
 
@@ -11,7 +11,7 @@ This inventory is the traceability layer between the course packet and the repos
 | Spot the components | `docs/event-components.md` | Implemented |
 | Build the event loop | `docs/event-loop-reflection.md` | Implemented |
 | Procedural vs event-driven calculators | `src/procedural/ProceduralCalculator.java`, `src/EventDrivenCalculator.java`, `docs/paradigm-comparison.md` | Build-verified |
-| Debug the event handler | `src/bugfix/`, `docs/BugFixes.md` | Build-verified |
+| Debug the event handler | `docs/BugFixes.md` | Build-verified |
 | Design a system and prototype | `docs/SystemDesign.md`, `src/SmartHomePrototype.java` | Build-verified; Desktop-check |
 | Self-assessment and summary | `docs/self-assessment.md`, `docs/summary.md` | Implemented |
 
@@ -21,7 +21,7 @@ This inventory is the traceability layer between the course packet and the repos
 |---|---|---|
 | Weather station | `src/ObserverDemo.java` and observer classes | Build-verified |
 | Legacy Observer evaluation | `src/legacy/LegacyObserverDemo.java`, `docs/LegacyLimitations.md` | Build-verified |
-| Refactoring to a custom observer | `src/custom/`, `docs/refactoring-notes.md` | Build-verified |
+| Refactoring to a custom observer | `src/custom/`, `docs/Comparison.md` | Build-verified |
 | Notification comparison | `src/property/PropertyChangeDemo.java`, `docs/Comparison.md` | Build-verified |
 | Self-assessment and summary | `docs/self-assessment.md`, `docs/summary.md` | Implemented |
 
@@ -48,16 +48,16 @@ The source examples are intentionally separated by the learning emphasis rather 
 
 | Requirement | Evidence | Status |
 |---|---|---|
-| MySQL schema and relationship | `sql/schema.sql` | SQL-reviewed; Database-check |
+| MySQL schema and relationship | `sql/schema.sql` | SQL-reviewed; Sandbox-database; Database-check |
 | Environment-based connection | `DatabaseUtil.java` | Build-verified |
 | Observable student/program model | `Student.java`, `Program.java` | Build-verified |
 | Named background load task | `LoadStudentsTask.java` | Build-verified |
 | Named background save task | `SaveStudentTask.java` | Build-verified |
 | FXML shell and navigation | `main-view.fxml`, `MainController.java` | Build-verified; Desktop-check |
-| Email and program selection | `student-view.fxml`, `StudentController.java`, `StudentDao.java` | Build-verified; Database-check |
+| Email and program selection | `student-view.fxml`, `StudentController.java`, `StudentDao.java` | Build-verified; Sandbox-database; Database-check |
 | Visible scheduled refresh | `App.java`, status label and reload callback | Build-verified; Desktop-check |
 | Clean setup and run record | `docs/setup-and-acceptance.md` | Implemented; Database-check |
 
 ## Honest limits
 
-The repository records build results that were actually obtained in the sandbox. Swing and JavaFX windows cannot be treated as visually verified merely because they compile. The remaining desktop checks are marked explicitly instead of being presented as completed evidence. The same rule applies to MySQL: a successful Maven build is not a successful database acceptance test.
+The repository records build and runtime results obtained in a controlled verification environment. Swing and JavaFX windows are not treated as personally desktop-verified merely because they compile or because a runtime capture exists. The same distinction applies to MySQL: a sandbox database exercise is recorded separately from personal local acceptance.

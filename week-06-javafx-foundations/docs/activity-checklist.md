@@ -6,4 +6,4 @@
 - [ ] Explain the JavaFX Application Thread
 - [ ] Record desktop-check results
 
-The checked item is supported by source and a successful build. The remaining boxes are deliberately reserved for a student desktop session or a more specific activity implementation; they are not claimed as complete from compilation alone.
+The checked item is supported by source and a successful build. Unchecked items are outside the claims made by this repository until their specific evidence is added.

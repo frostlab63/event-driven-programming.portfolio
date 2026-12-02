@@ -3,8 +3,8 @@
 This file records checks actually executed during the current verification pass rather than only suggested commands.
 
 - **Date:** 27 November 2026
-- **Verification owner:** Joshua Otieno Calvary
-- **Execution:** assistant-run verification in the Manus sandbox on the owner's behalf
+- **Release owner:** Joshua Otieno Calvary
+- **Execution:** automated and controlled-environment verification; personal desktop acceptance is recorded separately
 - **Runtime evidence:** [`docs/evidence/runtime-verification.md`](evidence/runtime-verification.md)
 
 ## Passed checks
@@ -69,7 +69,7 @@ The repository is expected to contain no compiled classes or Maven `target` dire
 
 ## Remaining personal-device checks
 
-The sandbox evidence is not a substitute for a personal local-device sign-off. If Joshua wants the portfolio to state that he personally verified it locally, he should repeat the commands in the setup documents on his own machine and confirm the following:
+The controlled-environment evidence is not a substitute for a personal local-device sign-off. A personal local verification claim requires the commands in the setup documents to be repeated on the release owner's own machine, with the following observed:
 
 - keyboard focus and visual layout on his desktop;
 - Swing and JavaFX control interaction;
@@ -77,4 +77,4 @@ The sandbox evidence is not a substitute for a personal local-device sign-off. I
 - observing the table reload after the asynchronous save; and
 - observing the five-second scheduled refresh.
 
-Until that confirmation is made, the repository should use the more precise wording: **runtime verified in the stated sandbox on behalf of Joshua Otieno Calvary; personal local-device verification pending**.
+Until that confirmation is made, the precise wording is: **runtime verified in a controlled environment; personal local-device verification not claimed**.

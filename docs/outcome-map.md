@@ -5,7 +5,7 @@ The repository is organized around evidence rather than copied tutorial prose.
 | Course outcome | Evidence | Verification |
 |---|---|---|
 | Identify event source, event, listener, handler | Week 1 event map and calculator | Readable mapping plus runnable calculator |
-| Implement loose notification | Week 2 observer interfaces | Demo output and unit-style assertions |
+| Implement loose notification | Week 2 observer interfaces | Console demonstration output |
 | Protect Swing's EDT | Weeks 3–5 applications | `SwingUtilities.invokeLater` in entry points |
 | Handle user interaction | Week 4 form | Action, item, and document listeners |
 | Build data-heavy desktop UI | Week 5 explorer | JTable/JTree/JList and custom renderer |

@@ -1,1 +1,3 @@
-public interface Observer { void update(WeatherReading reading); }
+public interface Observer {
+  void update(WeatherReading reading);
+}

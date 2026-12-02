@@ -1,12 +1,9 @@
 # Week 4 self-assessment
 
-## Questions to answer after a local run
+## Implementation evidence
 
-- Which course outcome is demonstrated by the main example?
-- What would a reviewer observe if the thread/listener/binding rule were broken?
-- Which class or method is the clearest evidence in this folder?
-- What remains a desktop-check rather than a build claim?
+`RegistrationForm` uses an action listener for submission, an item listener for programme selection, and a document listener for live text validation. `ListenerTechniques` places a named listener, lambda, and method reference beside one another so the difference is visible in code rather than only described in prose.
 
-## Current evidence
+## Technical limitation
 
-The source files compile in the repository verification pass. GUI interaction and visual layout remain desktop checks and should be dated after a local run rather than guessed from the build.
+The validation rule is intentionally small: it checks that the required fields contain text. It does not yet validate email format, duplicate registration numbers, or persistence. Those would be separate requirements rather than assumptions hidden inside the event handlers.

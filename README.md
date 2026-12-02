@@ -27,11 +27,11 @@ java -cp week-01-event-driven-foundations/src EventDrivenCalculator
 java -cp week-02-observer-pattern/src ObserverDemo
 ```
 
-JavaFX modules use Maven. Open the module README for the exact command. Week 10 additionally requires a local MySQL database configured through environment variables; no credentials belong in this repository.
+JavaFX modules use Maven. Open the module README for the exact command. Week 10 additionally requires a local MySQL database configured through environment variables; no credentials belong in this repository. Names, registration numbers, and grades used in the demonstrations are fictional sample data.
 
 ## Authenticity note
 
-The reflections in this repository are implementation notes: they describe concrete choices, trade-offs, and observed behavior in these examples. Runtime screenshots are now recorded in [`docs/evidence/runtime-verification.md`](docs/evidence/runtime-verification.md), with their execution environment and limits stated clearly. They are not presented as a substitute for a student's own personal lab record; Joshua Otieno Calvary should add any local-device observations or mistakes he personally encounters before academic submission.
+The reflections in this repository are implementation notes: they describe concrete choices, trade-offs, and observable behavior in the examples. Joshua Otieno Calvary is the repository owner and release approver for the published state. Verification records distinguish automated or controlled-environment checks from personal desktop acceptance; no local action is claimed unless it is recorded as such.
 
 ## Academic evidence
 

@@ -1,12 +1,9 @@
 # Week 5 self-assessment
 
-## Questions to answer after a local run
+## Implementation evidence
 
-- Which course outcome is demonstrated by the main example?
-- What would a reviewer observe if the thread/listener/binding rule were broken?
-- Which class or method is the clearest evidence in this folder?
-- What remains a desktop-check rather than a build claim?
+`ComponentModelDemo` places a `JTable`, `JList`, and `JTree` behind a tabbed pane. `FileExplorer` adds the multi-pane relationship and a custom list renderer. The examples keep the data local and deterministic so the component model remains the subject of the exercise.
 
-## Current evidence
+## Technical limitation
 
-The source files compile in the repository verification pass. GUI interaction and visual layout remain desktop checks and should be dated after a local run rather than guessed from the build.
+The explorer is a component demonstration, not a production file manager. It does not modify files, persist navigation state, or implement a complete menu/dialog workflow. Those omissions are intentional boundaries for this week’s scope.

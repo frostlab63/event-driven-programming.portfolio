@@ -1,12 +1,9 @@
 # Week 3 self-assessment
 
-## Questions to answer after a local run
+## Implementation evidence
 
-- Which course outcome is demonstrated by the main example?
-- What would a reviewer observe if the thread/listener/binding rule were broken?
-- Which class or method is the clearest evidence in this folder?
-- What remains a desktop-check rather than a build claim?
+`StudentPortal` creates its window through `SwingUtilities.invokeLater`, uses `BorderLayout` for the outer frame, and uses `GridLayout` for the labelled student form. `BasicWindow` isolates the smallest JFrame example, while `EdtCheck` makes the thread rule observable instead of leaving it as a comment.
 
-## Current evidence
+## Technical limitation
 
-The source files compile in the repository verification pass. GUI interaction and visual layout remain desktop checks and should be dated after a local run rather than guessed from the build.
+This week demonstrates layout and EDT structure only. The portal has no persistence layer and no validation workflow; those concerns belong to later activities. A desktop interaction record is separate from the successful source compilation record.

@@ -1,12 +1,9 @@
 # Week 7 self-assessment
 
-## Questions to answer after a local run
+## Implementation evidence
 
-- Which course outcome is demonstrated by the main example?
-- What would a reviewer observe if the thread/listener/binding rule were broken?
-- Which class or method is the clearest evidence in this folder?
-- What remains a desktop-check rather than a build claim?
+`EventDemo` installs a key-event filter on the parent and consumes Escape before it reaches a child handler. `CustomEvent` and `CustomEventDemo` show how a domain-specific event can carry meaning beyond a generic button action.
 
-## Current evidence
+## Technical limitation
 
-The source files compile in the repository verification pass. GUI interaction and visual layout remain desktop checks and should be dated after a local run rather than guessed from the build.
+The event examples cover action, key, mouse, filtering, and custom-event structure. Drag-and-drop is discussed as a design boundary but is not presented as a completed workflow in this module.

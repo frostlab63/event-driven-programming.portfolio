@@ -1,12 +1,9 @@
 # Week 9 self-assessment
 
-## Questions to answer after a local run
+## Implementation evidence
 
-- Which course outcome is demonstrated by the main example?
-- What would a reviewer observe if the thread/listener/binding rule were broken?
-- Which class or method is the clearest evidence in this folder?
-- What remains a desktop-check rather than a build claim?
+`FreezeDemo` shows the failure mode: sleeping in an action handler blocks the JavaFX Application Thread. `AsyncDemo` moves repeated work into a `Service`-created `Task`, binds progress and status to the scene, and exposes cancellation through a separate control.
 
-## Current evidence
+## Technical limitation
 
-The source files compile in the repository verification pass. GUI interaction and visual layout remain desktop checks and should be dated after a local run rather than guessed from the build.
+The worker uses a short simulated delay rather than a real network or database operation. The important evidence is the thread boundary and state propagation, not the duration of the simulated work.

@@ -1,12 +1,9 @@
 # Week 8 self-assessment
 
-## Questions to answer after a local run
+## Implementation evidence
 
-- Which course outcome is demonstrated by the main example?
-- What would a reviewer observe if the thread/listener/binding rule were broken?
-- Which class or method is the clearest evidence in this folder?
-- What remains a desktop-check rather than a build claim?
+`BindingDemo` connects a text field, a model property, a mirrored label, and a derived character count. `ListenerDemo` combines a bidirectional text binding with a change listener that counts updates. The examples show both automatic propagation and explicit observation.
 
-## Current evidence
+## Technical limitation
 
-The source files compile in the repository verification pass. GUI interaction and visual layout remain desktop checks and should be dated after a local run rather than guessed from the build.
+The model is deliberately small and in-memory. It demonstrates binding direction and derived state, but it does not address validation, persistence, or lifecycle disposal in a larger application.
