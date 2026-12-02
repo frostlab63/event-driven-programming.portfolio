@@ -2,7 +2,7 @@
 
 **Portfolio:** `event-driven-programming.portfolio`
 **Course:** RBCS 7312 Event-Driven Programming in Java
-**Core developer and release approver:** Joshua Otieno Calvary
+**Main developer and release approver:** Joshua Otieno Calvary
 **Evidence date:** 27 November 2026
 **Execution environment:** controlled Linux environment, JDK 21, Maven 3.8.7, Xvfb virtual display, temporary MariaDB 10.11 instance
 

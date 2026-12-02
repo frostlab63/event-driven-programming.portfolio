@@ -31,7 +31,7 @@ JavaFX modules use Maven. Open the module README for the exact command. Week 10 
 
 ## Project ownership
 
-Joshua Otieno Calvary is the core developer and release approver for the published state. The portfolio records implementation choices, trade-offs, runnable examples, and verification results for the ten-week course progression.
+Joshua Otieno Calvary is the main developer and release approver for the published state. The portfolio records implementation choices, trade-offs, runnable examples, and verification results for the ten-week course progression.
 
 ## Academic evidence
 

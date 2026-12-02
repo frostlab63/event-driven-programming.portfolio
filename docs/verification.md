@@ -3,7 +3,7 @@
 This file records checks actually executed during the current verification pass rather than only suggested commands.
 
 - **Date:** 27 November 2026
-- **Core developer and release approver:** Joshua Otieno Calvary
+- **Main developer and release approver:** Joshua Otieno Calvary
 - **Execution:** automated and controlled-environment verification
 - **Runtime evidence:** [`docs/evidence/runtime-verification.md`](evidence/runtime-verification.md)
 
